@@ -1,5 +1,3 @@
-# LETSDEFEND
-
 ## OBJETIVOS
 
 ---
